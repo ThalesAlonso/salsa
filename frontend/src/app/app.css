@@ -1,0 +1,149 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  color: #18212f;
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.page-shell {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 32px 16px;
+  background:
+    linear-gradient(135deg, rgba(32, 99, 155, 0.14), transparent 36%),
+    linear-gradient(315deg, rgba(225, 99, 76, 0.16), transparent 40%),
+    #f6f8fb;
+}
+
+.calculator-panel {
+  width: min(100%, 520px);
+  padding: 32px;
+  border: 1px solid #d7dee8;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 18px 55px rgba(24, 33, 47, 0.12);
+}
+
+.panel-header {
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #20639b;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 8vw, 2.75rem);
+  line-height: 1.05;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  color: #516173;
+  line-height: 1.5;
+}
+
+.shipping-form {
+  display: grid;
+  gap: 18px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  font-weight: 650;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 46px;
+  box-sizing: border-box;
+  border: 1px solid #c7d0dc;
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: #18212f;
+  background: #ffffff;
+  font: inherit;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #20639b;
+  outline: 3px solid rgba(32, 99, 155, 0.15);
+}
+
+.field small {
+  color: #b83f32;
+  font-weight: 500;
+}
+
+button {
+  min-height: 48px;
+  border: 0;
+  border-radius: 6px;
+  color: #ffffff;
+  background: #20639b;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #174f7d;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.58;
+}
+
+.message {
+  margin: 18px 0 0;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.error {
+  color: #7a271e;
+  background: #ffe8e3;
+}
+
+.result {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: 22px;
+  padding: 18px;
+  border-radius: 8px;
+  background: #eff7f2;
+}
+
+.result span {
+  color: #376246;
+  font-weight: 700;
+}
+
+.result strong {
+  color: #173d28;
+  font-size: 1.7rem;
+}
+
+@media (max-width: 520px) {
+  .calculator-panel {
+    padding: 24px;
+  }
+
+  .result {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
